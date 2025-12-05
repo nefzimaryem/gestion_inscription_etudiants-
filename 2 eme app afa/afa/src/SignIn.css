@@ -1,0 +1,101 @@
+.upload-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: #000; 
+  
+}
+
+.upload-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url("./img/background.jpeg") no-repeat center center/cover;
+  filter: blur(5px) brightness(0.4);
+  z-index: 1;
+}
+
+.upload-content {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+  width: 400px;
+  padding: 40px;
+  border-radius: 40px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  margin: 0 auto;
+  height: 450px;
+  
+  
+}
+
+
+
+.upload-header {
+  font-size: 40px;
+  color: #f9f6f6;
+  font-family: 'Arial', sans-serif;
+  margin-bottom: 70px;
+  text-align: center;
+  font-weight: bold;
+ 
+}
+
+.upload-form label {
+  display: block;
+  margin-bottom: 10px;
+  margin-top: 30px;
+  color: #d3d3d3;
+  font-size: 0.9rem;
+  font-size: 18px;
+  margin-left: 50px;
+}
+.upload-form input {
+  width: 300px;
+  padding: 2px;
+  font-size: 10px;
+  border: 1px solid #ddd;
+  border-radius: 20px;
+  height: 35px;
+  margin-left: 60px;
+  margin-bottom: 30px;
+}
+
+.upload-form input :hover {
+ background-color: #a78787;
+  
+}
+
+
+
+.button-signin  {
+  background-color: #FF8A00;
+  border: none;
+  color: rgb(255, 255, 255);
+  font-size: 1rem;
+  padding: 12px;
+  cursor: pointer;
+  border-radius: 30px;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  margin-left: 140px;
+  width: 130px;
+  margin-top: 20px;
+}
+
+.button-signin :hover {
+ background-color: #b6670e;
+ transform: scale(1.05);
+}
+.signup-link{
+  color:#FF8A00;
+  text-decoration: none;
+  
+}

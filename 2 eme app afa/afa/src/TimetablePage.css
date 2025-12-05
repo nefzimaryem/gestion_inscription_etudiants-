@@ -1,0 +1,181 @@
+/* Styles généraux */
+.timetable-container {
+    padding: 100px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: rgb(240, 239, 244);
+    margin-top: 30px;
+    
+   
+    
+    
+
+}
+
+
+.timetable-container::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+    filter: blur(5px) brightness(0.5);
+    z-index: -1; /* Place l'élément derrière le contenu */
+}
+
+.timetable-container h1 {
+    margin-bottom: 10px;
+    font-size: 100px;
+    color: rgb(47, 50, 139);
+    /*background:url(../src/img/p7.png)no-repeat center center/cover; */
+    width: 1520px;
+    height: 100px;
+    text-align: center;
+    justify-content: center;
+    margin-top: 0px;
+    margin-left: 0px;
+    padding-top: 100px;
+    padding-bottom: 50px;
+    margin-right: 0px;
+    box-shadow: #0e0e0e;
+}
+
+.timetable-container p {
+    margin-bottom: 30px;
+    font-size: 20px;
+    color: rgb(21, 21, 21);/* Ajout de couleur blanche pour le texte pour meilleure visibilité*/
+}
+
+.specialties {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    
+}
+
+.specialty-card {
+    background: #f4f4f4;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 100%;
+    width: 90%;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: left;
+    background-color: #FF8A00;
+}
+
+.specialty-card h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    color: #f9fafa;
+}
+
+.specialty-card p {
+    margin-bottom: 15px;
+    color: #fdfcfc;
+}
+
+.schedule-link {
+    text-decoration: none;
+    color: #FF8A00;
+    background: #f8f9fa;
+    padding: 10px 15px;
+    border-radius: 5px;
+    display: inline-block;
+    
+    
+}
+
+.schedule-link:hover {
+    transform: scale(1.05);
+    
+}
+.logoAFA{
+    width: 600px;
+    height: 70px;
+
+}
+.students-link{
+    position: absolute; 
+      top: 0; 
+      right: 0; 
+      padding: 20px;
+      text-decoration: none;
+      color: #f7f2f2;
+      border-radius: 30px;
+      width: auto;
+      margin-top: 20px;
+      margin-right: 180px;
+      font-size: 17px;
+      background-color: #FF8A00;
+      height: 10px;
+      text-align: center;
+      padding-bottom: 20px;
+      padding-top: 10px;
+
+
+
+}
+.students-link:hover{
+    background-color: #d57910;
+}
+.students{
+    width: 100%;
+    height: 20px;
+    padding: 0px;
+
+}
+.text{
+    font-size: 500px;
+    font-weight: bolder;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    position: absolute; 
+      top: 0;
+      left: 0; 
+      margin: 0px; 
+      padding: 0px;
+      padding-top: 20px;
+    
+}
+.text2{
+    color: #FF8A00;
+    font-size: 300%;
+    margin-top: 40px;
+    
+    
+}
+.blocA{
+   /*background-color: #3498db;*/
+   width: 100%;
+   padding: 3px;
+   height: 500px;
+   padding-bottom: 30px;
+   position: relative; /* Ajout crucial : position relative pour le conteneur */
+     
+    
+  
+}
+.afa{
+    margin-top: 200px;
+    width: 540px;
+}
+.image11{
+    
+       
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    top: 0;        /* Positionne l'image tout en haut */
+    right: 0;      /* Positionne l'image tout à droite */
+    object-fit: cover;
+   
+    margin-top: 20px;   /* Marge supérieure pour décaler légèrement */
+    margin-right: 20px; /* Marge droite pour décaler légèrement */
+}
+     
+      
+
